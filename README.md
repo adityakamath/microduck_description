@@ -3,6 +3,7 @@
 [![ROS 2](https://img.shields.io/badge/ROS_2-blue?logo=ros)](https://docs.ros.org)
 [![CI](https://github.com/adityakamath/microduck_description/actions/workflows/ci.yml/badge.svg)](https://github.com/adityakamath/microduck_description/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![Meshes](https://img.shields.io/badge/Meshes-CC_BY--NC--SA_4.0-lightgrey.svg)](meshes/LICENSE.md)
 
 > URDF and xacro description for [Microduck](https://pollen-robotics.com/microduck/) — [Pollen Robotics](https://pollen-robotics.com/)' 25 cm open-source biped that walks, sits, kicks, and learns.
 
@@ -64,6 +65,6 @@ ros2 launch microduck_description urdf.launch.py
 
 ## License
 
-The URDF, xacro, and launch files in this package are Apache 2.0 — see [LICENSE](LICENSE).
+Everything except the STL meshes is Apache 2.0 — see [LICENSE](LICENSE).
 
-The STL mesh assets originate from [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl). Per the [Microduck press kit](https://pollen-robotics.com/microduck/press-kit/), the software stack is Apache 2.0, but the mechanical and electronic design files are not covered by that statement — refer to the upstream repository for the applicable terms before redistributing the meshes.
+The STL meshes are Copyright [Pollen Robotics](https://pollen-robotics.com/), from [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl), and licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): credit required, no commercial use, adaptations under the same license. See [meshes/LICENSE.md](meshes/LICENSE.md).
